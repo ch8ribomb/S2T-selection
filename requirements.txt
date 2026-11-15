@@ -1,0 +1,4 @@
+pyperclip
+opencc-python-reimplemented
+pystray
+pillow
